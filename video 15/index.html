@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paragraph Styling</title>
+
+    <style>
+        .container p:first-of-type {
+            background-color: yellow;
+            color: red;
+            padding: 10px;
+        }
+
+        .container p:not(:first-of-type) {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla veniam, quam sit aut numquam beatae possimus illum odio aliquam quidem tempora est, vel aliquid nobis sunt molestiae rerum harum, autem commodi quasi quis!
+        </p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum accusantium iusto praesentium nemo maiores qui eos eligendi nisi minima, vel aliquid, perspiciatis magnam.</p>
+        <p>This is paragraph 3.</p>
+        <p>This is paragraph 4.</p>
+        <p>This is paragraph 5.</p>
+    </div>
+
+</body>
+</html>
